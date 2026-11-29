@@ -1,5 +1,6 @@
 // ignore_for_file: sort_child_properties_last
 
+import 'package:flutter_sau_welcome_app/views/home_ui.dart';
 import 'package:material_ui/material_ui.dart';
 
 class PasswordChaangeUi extends StatelessWidget {
@@ -15,7 +16,6 @@ class PasswordChaangeUi extends StatelessWidget {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-  
               Image.asset(
                 'assets/images/img_correct.png',
                 width: 100.0,
@@ -24,7 +24,6 @@ class PasswordChaangeUi extends StatelessWidget {
               ),
               const SizedBox(height: 32.0),
 
-      
               const Text(
                 'Password Changed!',
                 textAlign: TextAlign.center,
@@ -48,19 +47,15 @@ class PasswordChaangeUi extends StatelessWidget {
               ),
               const SizedBox(height: 40.0),
 
-          
               ElevatedButton(
                 onPressed: () {
-            
+                  Navigator.pushAndRemoveUntil(
+                    context,
+                    MaterialPageRoute(builder: (context) => const HomeUi()),
+                    (route) =>
+                        false, 
+                  );
                 },
-                child: const Text(
-                  'Back to Login',
-                  style: TextStyle(
-                    color: Colors.white,
-                    fontSize: 15.0,
-                    fontWeight: FontWeight.w600,
-                  ),
-                ),
                 style: ElevatedButton.styleFrom(
                   backgroundColor: const Color(0xFF1E232C),
                   minimumSize: const Size(double.infinity, 56.0),
@@ -68,6 +63,14 @@ class PasswordChaangeUi extends StatelessWidget {
                     borderRadius: BorderRadius.circular(8.0),
                   ),
                   elevation: 0,
+                ),
+                child: const Text(
+                  'Back to Login',
+                  style: TextStyle(
+                    color: Colors.white,
+                    fontSize: 15.0,
+                    fontWeight: FontWeight.w600,
+                  ),
                 ),
               ),
             ],
