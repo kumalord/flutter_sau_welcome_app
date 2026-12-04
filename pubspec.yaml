@@ -14,7 +14,7 @@ dependencies:
   flutter:
     sdk: flutter
   material_ui: ^1.1.0
-  0.0google_fonts: ^9.
+  google_fonts: ^9.0.0
   font_awesome_flutter: ^11.0.0
  
   cupertino_icons: ^1.0.8
